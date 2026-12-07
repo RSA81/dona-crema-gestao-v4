@@ -1,5 +1,5 @@
 const crypto=require('node:crypto');
-const allowed=new Set(['bootstrap','saveClient','getClient','clientBalances','saveDocument','history','loadDocument','updatePaymentMethod','recordPayment','setOrderStatus','documentPDF','clientPDF']);
+const allowed=new Set(['bootstrap','saveClient','getClient','clientBalances','saveDocument','history','loadDocument','updatePaymentMethod','recordPayment','setOrderStatus','documentPDF','clientPDF','listBarcodes','assignBarcode','goalDashboard','saveGoal']);
 const mac=(s,k)=>crypto.createHmac('sha256',k).update(s).digest('base64url');
 const eq=(a,b)=>{const x=Buffer.from(String(a)),y=Buffer.from(String(b));return x.length===y.length&&crypto.timingSafeEqual(x,y)};
 const cookie='dc_session';

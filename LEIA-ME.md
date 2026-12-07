@@ -1,3 +1,11 @@
+# Atualização V4.2
+
+Para atualizar uma implantação existente da V4.0 ou V4.1, siga **ATUALIZACAO-V4.2.md**. As instruções abaixo correspondem à instalação inicial V4; não refaça essa instalação se já estiver funcionando.
+
+# Atualização V4.1
+
+**Se já utiliza a V4.0, siga primeiro `ATUALIZACAO-V4.1.md`.** As instruções abaixo são a referência da implantação inicial V4.0; as três variáveis permanecem iguais.
+
 # Dona Crema — Gestão Comercial V4.0
 
 **Implantação sem Google Cloud, Supabase, Node instalado no computador ou nova planilha.** O Netlify hospeda o aplicativo (não redireciona). O Apps Script existente funciona exclusivamente como conector autenticado. O acesso é administrativo, com uma senha forte. Os dados permanecem na planilha privada.
